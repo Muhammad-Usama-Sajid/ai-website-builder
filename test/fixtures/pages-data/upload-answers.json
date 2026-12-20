@@ -1,0 +1,9 @@
+{
+ "_note": "Answers as recorded in real uploads (26-28 Nov 2026: data/revisions/solopreneur/work/upload-capture.log and the Bloom build logs), trimmed.",
+ "token": { "token": "tok-abc" },
+ "upload": { "jobId": "76504b46-108e-495a-be8c-9389a3dcb35c:1795972308033:2rVghLoEnYQ1VNcbOIwvCcnFEEo", "checkStatusAfterMs": 1000 },
+ "jobActive": [{ "id": "76504b46-108e-495a-be8c-9389a3dcb35c:1795972308033:2rVghLoEnYQ1VNcbOIwvCcnFEEo", "libraryId": "6b04762823343c0c4ed1c1a5", "status": 1, "isActive": true }],
+ "jobDone": [{ "id": "76504b46-108e-495a-be8c-9389a3dcb35c:1795972308033:2rVghLoEnYQ1VNcbOIwvCcnFEEo", "libraryId": "6b04762823343c0c4ed1c1a5", "status": 3, "isActive": false, "isSuccess": true, "assetId": "5712aac2-54b7-46a3-bc56-b2e1940a91e5", "assetRecord": { "assetType": "IMAGE" } }],
+ "assetReference": { "media": [{ "id": "6b069c9d4231941fd3b16fe8", "recordType": 2, "systemDataId": "5712aac2-54b7-46a3-bc56-b2e1940a91e5", "filename": "logo.png", "mediaFocalPoint": { "x": 0.5, "y": 0.5, "source": 3 } }] },
+ "contentItem": { "id": "6b069c9d4231941fd3b16fe8", "recordType": 2, "filename": "logo.png", "systemDataId": "5712aac2-54b7-46a3-bc56-b2e1940a91e5", "assetUrl": "https://images.squarespace-cdn.com/content/v1/6b04762823343c0c4ed1c1a5/x/logo.png" }
+}

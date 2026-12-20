@@ -1,0 +1,19 @@
+{
+  "_note": "Every Squarespace-specific guess used by fill.js lives in this file. None of these values has been checked against a real Squarespace editor. Correct them from an `npm run sqsp:probe` report; the logic in fill.js should not need to change. Button patterns are regular expressions matched against the button's accessible name, ignoring case.",
+  "waitUntil": "domcontentloaded",
+  "editButton": "^edit$",
+  "saveButtons": ["^save$", "^(done|exit)$"],
+  "confirmSaveButton": "^save$",
+  "enterBlock": "dblclick",
+  "requireEditable": true,
+  "waits": {
+    "pageLoadTimeoutMs": 60000,
+    "actionTimeoutMs": 30000,
+    "afterLoadMs": 6000,
+    "afterEditMs": 3000,
+    "afterEnterBlockMs": 400,
+    "afterTypeMs": 250,
+    "afterSaveMs": 1500,
+    "afterConfirmSaveMs": 3000
+  }
+}

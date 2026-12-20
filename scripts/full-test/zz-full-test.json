@@ -1,0 +1,19 @@
+{
+ "about": "THE QUICK FULL TEST's block list (work order 3 W3b G5; W4 format, knowledge/LAYOUT-LIST.md). Data only. One section, every block native, one text style per text block, no padding, no offset, no code. W5 (4 Dec 2026): one empty desktop row under the eyebrow (the design check now measures like the save: 13px at 1024 was a block-gap). Places from the zz-proof2 hero that passed the gate on 3 Dec 2026; one empty phone row over the photo (the phone-space check, owner look review 4 Dec 2026: 116px was more than 2 empty rows); the phone eyebrow has 2 rows since the practice site's Monospace became a pill (W5, 4 Dec 2026). full-test.mjs copies it to the practice site's design/layout/ and makes the design and the page with the two W4 scripts.",
+ "client": "mz03a56740cf",
+ "page": "zz-full-test",
+ "title": "ZZ Full Test",
+ "sections": [
+  {
+   "theme": "dark", "rows": { "d": 21, "m": 26 }, "gap": 11,
+   "blocks": [
+    { "key": "photo", "type": "image", "img": "about-workshop-crop", "radius": 4, "z": 16, "d": [14, 26, 3, 20], "m": [2, 10, 15, 25] },
+    { "key": "eyebrow-line", "type": "line", "z": 35, "d": [2, 3, 5, 7], "m": [2, 3, 1, 3] },
+    { "key": "eyebrow", "type": "text", "style": "mono", "words": "Quick full test · practice site", "dva": "center", "va": "center", "d": [3, 10, 5, 7], "m": [3, 10, 1, 3] },
+    { "key": "title", "type": "text", "style": "h1", "words": "One small page, checked.", "d": [2, 13, 8, 13], "m": [2, 10, 3, 8] },
+    { "key": "text", "type": "text", "style": "p2", "words": "This page is made by the tool after every tool change, from a fixed block list, and then checked. Nothing here is for a client.", "d": [2, 12, 13, 15], "m": [2, 10, 8, 11] },
+    { "key": "button", "type": "button", "text": "A native button", "href": "/", "z": 60, "d": [2, 9, 16, 18], "m": [2, 10, 12, 14] }
+   ]
+  }
+ ]
+}

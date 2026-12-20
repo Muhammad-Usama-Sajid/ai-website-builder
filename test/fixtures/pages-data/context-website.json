@@ -1,0 +1,61 @@
+{
+ "website": {
+  "id": "6b04762823343c0c4ed1c1a5",
+  "imageMetadataProcessingEnabled": false
+ },
+ "homepageCollectionId": "6b04762923343c0c4ed1c1c3",
+ "siteLayout": [
+  {
+   "identifier": "mainNav",
+   "name": "Main Navigation",
+   "links": [
+    {
+     "title": "Home",
+     "urlId": "home",
+     "typeName": "page",
+     "collectionId": "6b04762923343c0c4ed1c1c3",
+     "enabled": true,
+     "collectionType": 10
+    }
+   ]
+  },
+  {
+   "identifier": "_hidden",
+   "name": "Not Linked",
+   "links": [
+    {
+     "title": "Join Build Test",
+     "urlId": "join-build-test",
+     "typeName": "page",
+     "collectionId": "6b06d433a027ef7b81d729e4",
+     "enabled": true,
+     "collectionType": 10
+    },
+    {
+     "title": "Home Layout Test",
+     "urlId": "home-layout-test",
+     "typeName": "page",
+     "collectionId": "6b06c291ce3a7a4983992774",
+     "enabled": true,
+     "collectionType": 10
+    },
+    {
+     "title": "New Join",
+     "urlId": "new-join",
+     "typeName": "page",
+     "collectionId": "6b047bb7df363a40f0da6e84",
+     "enabled": true,
+     "collectionType": 10
+    },
+    {
+     "title": "New Gallery",
+     "urlId": "new-gallery",
+     "typeName": "page",
+     "collectionId": "6b047b9a479f1473b5721ced",
+     "enabled": true,
+     "collectionType": 10
+    }
+   ]
+  }
+ ]
+}

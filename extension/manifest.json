@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Site Builder Board",
+  "version": "0.5.0",
+  "description": "Client board for the local Squarespace site builder. Add a client brief, review the generated site, then build.",
+  "permissions": ["sidePanel", "alarms", "notifications", "storage", "contextMenus"],
+  "host_permissions": ["http://127.0.0.1:4317/*"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "panel.html" },
+  "action": { "default_title": "Open the boards (right-click for the side panel)" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

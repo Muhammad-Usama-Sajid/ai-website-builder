@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Boards</title>
+  <link rel="icon" href="icons/icon48.png">
+  <!-- The phone app (owner, 30 Nov 2026): installable from the browser; knowledge/PHONE-APP.md -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/app-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Board">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#282e33" media="(prefers-color-scheme: dark)">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/board.css">
+  <link rel="stylesheet" href="css/card.css">
+  <link rel="stylesheet" href="css/panels.css">
+  <link rel="stylesheet" href="css/views.css">
+  <link rel="stylesheet" href="css/drawer.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/website.css">
+  <link rel="stylesheet" href="css/phone.css">
+</head>
+<body>
+  <header class="top" id="top">
+    <button type="button" class="brand" id="brand" aria-label="All boards">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor"><rect x="2" y="2" width="5" height="12" rx="1.2"/><rect x="9" y="2" width="5" height="7.5" rx="1.2"/></svg></span>
+      Boards
+    </button>
+    <ul class="health" id="health" aria-label="Model status"></ul>
+    <div class="search">
+      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="4.3"/><path d="M10.2 10.2l3.3 3.3"/></svg>
+      <input type="search" id="search" placeholder="Search" aria-label="Search cards" autocomplete="off">
+    </div>
+    <button type="button" class="primary" id="create-button">Create</button>
+    <button type="button" id="bell" class="icon-btn bell" aria-label="Notifications">
+      <svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V7.5a4 4 0 0 1 8 0V11l1.2 1.5H2.8z"/><path d="M6.6 14a1.5 1.5 0 0 0 2.8 0"/></svg>
+      <span class="bell-count" id="bell-count" aria-hidden="true"></span>
+    </button>
+    <button type="button" id="help-button" class="icon-btn" aria-label="Keyboard shortcuts" title="Keyboard shortcuts">
+      <svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M6.3 6.2a1.8 1.8 0 1 1 2.4 1.7c-.5.2-.7.6-.7 1.1v.3M8 11.3v.2"/></svg>
+    </button>
+    <button type="button" id="me-button" class="me" aria-label="Account and settings"></button>
+  </header>
+
+  <p class="offline-note" id="offline-note" role="status" hidden>Offline: the PC cannot be reached. You see the last saved copy.</p>
+
+  <p class="banner" id="offline" role="status" hidden>
+    The local tool is not running. Double-click <code>start.cmd</code> in the <code>sqsp-builder</code> folder. This page reconnects by itself.
+  </p>
+
+  <div class="workspace" id="workspace">
+    <aside class="side-panel" id="inbox-panel" aria-label="Inbox" hidden></aside>
+    <aside class="side-panel wide" id="planner-panel" aria-label="Planner" hidden></aside>
+    <section class="board-area" id="board-area">
+      <header class="board-head" id="board-head"></header>
+      <main class="board" id="board" aria-label="Lists"></main>
+      <main class="view" id="view" hidden></main>
+      <aside class="drawer" id="drawer" hidden></aside>
+    </section>
+    <main class="home" id="home" hidden></main>
+  </div>
+
+  <nav class="switcher" id="switcher" aria-label="Panels"></nav>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  <div id="popover-root"></div>
+
+  <dialog id="card-dialog" class="card-dialog" aria-label="Card"></dialog>
+  <dialog id="chat-dialog" class="chat-dialog" aria-label="Claude chat"></dialog>
+
+  <dialog id="form-dialog" aria-labelledby="form-title">
+    <form id="brief-form" method="dialog" novalidate>
+      <header class="dialog-head">
+        <h2 id="form-title">New client</h2>
+        <button type="button" class="icon-btn" data-close aria-label="Close">&times;</button>
+      </header>
+      <div class="dialog-body">
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <fieldset>
+          <legend>Business</legend>
+          <label class="stack-label">Business name <span class="req">required</span>
+            <input name="businessName" required autocomplete="off">
+          </label>
+          <label class="stack-label" id="form-kind-row">Kind of work
+            <select name="kind">
+              <option value="new-site">New website (free design first, then the build)</option>
+              <option value="revision">Revision of a live site (checklist + quick edits)</option>
+              <option value="shopify">Shopify</option>
+            </select>
+          </label>
+          <label class="stack-label">Industry / niche
+            <input name="niche" autocomplete="off" placeholder="e.g. Wedding florist">
+          </label>
+          <label class="stack-label">Location / area served
+            <input name="location" autocomplete="off" placeholder="e.g. Leeds, UK">
+          </label>
+          <label class="stack-label">Main goal of the website
+            <select name="goal">
+              <option>Enquiries</option>
+              <option>Bookings</option>
+              <option>Phone calls</option>
+              <option>Quote requests</option>
+            </select>
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>What they offer</legend>
+          <label class="stack-label">Services <span class="req">one per line</span>
+            <textarea name="services" rows="4"></textarea>
+          </label>
+          <label class="stack-label">Their customers
+            <textarea name="audience" rows="2" placeholder="Who buys from them, and what those people care about"></textarea>
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>Style</legend>
+          <label class="stack-label">Tone
+            <input name="tone" list="tones" autocomplete="off" placeholder="e.g. Refined and calm">
+            <datalist id="tones">
+              <option value="Luxury and refined"></option>
+              <option value="Warm and friendly"></option>
+              <option value="Bold and modern"></option>
+              <option value="Calm and minimal"></option>
+              <option value="Professional and trustworthy"></option>
+            </datalist>
+          </label>
+          <label class="stack-label">Brand colours or colour preferences
+            <input name="brandColors" autocomplete="off" placeholder="Hex codes, or e.g. deep green and oak">
+          </label>
+          <label class="stack-label">Sites the client likes
+            <input name="referenceSites" autocomplete="off">
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>True facts</legend>
+          <label class="stack-label">Facts the site may state <span class="req">experience, qualifications, awards, guarantees. Nothing else will be invented.</span>
+            <textarea name="facts" rows="4"></textarea>
+          </label>
+          <label class="stack-label">Testimonials from the client <span class="req">one per line: Quote - Name</span>
+            <textarea name="testimonials" rows="2"></textarea>
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>Contact details for the site</legend>
+          <label class="stack-label">Phone <input name="phone" autocomplete="off"></label>
+          <label class="stack-label">Email <input name="email" type="email" autocomplete="off"></label>
+          <label class="stack-label">Address <input name="address" autocomplete="off"></label>
+          <label class="stack-label">Opening hours <input name="hours" autocomplete="off"></label>
+        </fieldset>
+        <fieldset>
+          <legend>Anything else</legend>
+          <label class="stack-label">Notes <span class="req">paste the client's own message here</span>
+            <textarea name="notes" rows="5"></textarea>
+          </label>
+        </fieldset>
+      </div>
+      <footer class="dialog-foot">
+        <button type="submit" value="save" class="primary" id="form-save">Save to New</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <header class="dialog-head">
+      <h2 id="share-title">Share board</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Close">&times;</button>
+    </header>
+    <div class="dialog-body" id="share-body"></div>
+  </dialog>
+
+  <dialog id="shortcuts-dialog" aria-labelledby="shortcuts-title">
+    <header class="dialog-head">
+      <h2 id="shortcuts-title">Keyboard shortcuts</h2>
+      <button type="button" class="icon-btn" data-close aria-label="Close">&times;</button>
+    </header>
+    <div class="dialog-body">
+      <dl class="shortcuts">
+        <div><dt><kbd>N</kbd></dt><dd>Add a card to the list under the mouse</dd></div>
+        <div><dt><kbd>/</kbd></dt><dd>Search</dd></div>
+        <div><dt><kbd>F</kbd></dt><dd>Filter cards</dd></div>
+        <div><dt><kbd>B</kbd></dt><dd>Switch boards</dd></div>
+        <div><dt><kbd>E</kbd></dt><dd>Quick edit the card under the mouse</dd></div>
+        <div><dt><kbd>Enter</kbd></dt><dd>Open the card under the mouse</dd></div>
+        <div><dt><kbd>L</kbd></dt><dd>Labels for the card under the mouse</dd></div>
+        <div><dt><kbd>D</kbd></dt><dd>Dates for the card under the mouse</dd></div>
+        <div><dt><kbd>M</kbd></dt><dd>Members for the card under the mouse</dd></div>
+        <div><dt><kbd>C</kbd></dt><dd>Archive the card under the mouse</dd></div>
+        <div><dt><kbd>Space</kbd></dt><dd>Mark the card under the mouse complete</dd></div>
+        <div><dt><kbd>I</kbd> <kbd>P</kbd></dt><dd>Show or hide the Inbox / the Planner</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>Close a card, menu or editor</dd></div>
+        <div><dt><kbd>Ctrl</kbd> + <kbd>Enter</kbd></dt><dd>Save a comment or description</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>Show this list</dd></div>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog id="health-dialog" aria-labelledby="health-title">
+    <header class="dialog-head">
+      <h2 id="health-title"></h2>
+      <button type="button" class="icon-btn" data-close aria-label="Close">&times;</button>
+    </header>
+    <div class="dialog-body" id="health-body"></div>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fake site (test fixture)</title>
+  <style>
+    body { font-family: sans-serif; padding: 16px; }
+    .block { margin: 12px 0; padding: 8px; border: 1px dashed #bbb; }
+  </style>
+</head>
+<body>
+  <!--
+    Test fixture only: the "site" inside the fake editor. One <template> per page of the
+    atelier template, shown according to ?page=. The {{tokens}} are real token names from
+    templates/atelier.json (test/fill.test.js checks that), but each page holds only a few
+    of them on purpose, so the missing ones exercise "not found".
+  -->
+  <main></main>
+
+  <template data-page="home">
+    <div class="block">
+      <h1>{{home.hero.heading}}</h1>
+      <p>{{home.hero.subheading}}</p>
+    </div>
+    <div class="block">
+      <h3>{{home.services.items.2.title}}</h3>
+    </div>
+  </template>
+
+  <template data-page="about">
+    <div class="block" id="story">
+      <h2>{{about.story.heading}}</h2>
+      <p>{{about.story.body}}</p>
+    </div>
+  </template>
+
+  <template data-page="services">
+    <!-- Becomes editable but throws away whatever is typed into it. -->
+    <div class="block" id="stubborn" data-stubborn>
+      <h1>{{services.hero.heading}}</h1>
+    </div>
+    <!-- Never becomes editable. -->
+    <div class="block" id="locked" data-locked>
+      <h2>{{services.faq.heading}}</h2>
+    </div>
+  </template>
+
+  <template data-page="contact">
+    <div class="block" id="note">
+      <p>Call us: {{contact.form.note}} today</p>
+    </div>
+  </template>
+
+  <script>
+    const pageId = new URLSearchParams(location.search).get('page');
+    const main = document.querySelector('main');
+    const source = document.querySelector(`template[data-page="${pageId}"]`);
+    if (source) main.append(source.content.cloneNode(true));
+
+    // Count every change to the page, so a test can prove that a run touched nothing.
+    // sessionStorage is shared with the editor page and outlives moving to the next page.
+    const counter = `mutations:${pageId}`;
+    sessionStorage.setItem(counter, '0');
+    new MutationObserver((records) => {
+      sessionStorage.setItem(counter, String(Number(sessionStorage.getItem(counter)) + records.length));
+    }).observe(main, { subtree: true, childList: true, characterData: true, attributes: true });
+
+    // The assumed editor behaviour: text is only editable once the editor is in edit mode
+    // AND the block has been double-clicked. The block is not focused here, on purpose.
+    document.addEventListener('dblclick', (event) => {
+      const block = event.target.closest('.block');
+      if (!block || !window.parent.__editing || 'locked' in block.dataset) return;
+      block.setAttribute('contenteditable', 'true');
+    });
+
+    // The stubborn block refuses all typing, like an editor that ignores automated input.
+    document.addEventListener('beforeinput', (event) => {
+      if (event.target.closest('[data-stubborn]')) event.preventDefault();
+    });
+  </script>
+</body>
+</html>

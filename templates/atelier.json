@@ -1,0 +1,126 @@
+{
+  "id": "atelier",
+  "name": "Atelier",
+  "description": "Four-page premium service-business site: Home, About, Services, Contact.",
+  "pages": [
+    {
+      "id": "home", "title": "Home", "path": "/",
+      "sections": [
+        { "id": "hero", "label": "Hero", "layout": "hero", "slots": {
+          "eyebrow": { "type": "text", "max": 40, "hint": "Short category or locator line, e.g. 'Wedding florist, Leeds'. No slogan." },
+          "heading": { "type": "text", "max": 65, "hint": "The main promise in the customer's terms. Specific to this business." },
+          "subheading": { "type": "text", "max": 170, "hint": "One or two sentences: what they do, for whom, and the result." },
+          "cta_primary": { "type": "button", "hint": "The main action for the site's goal." },
+          "cta_secondary": { "type": "button", "hint": "A lower-commitment action, usually to /services." },
+          "image": { "type": "image", "hint": "Full-width hero photograph." }
+        } },
+        { "id": "intro", "label": "Intro statement", "layout": "statement", "slots": {
+          "heading": { "type": "text", "max": 95, "hint": "One confident sentence about what makes this business different." },
+          "body": { "type": "longtext", "max": 420, "hint": "A short paragraph expanding on it. Concrete, no filler." }
+        } },
+        { "id": "services", "label": "Services preview", "layout": "cards", "slots": {
+          "eyebrow": { "type": "text", "max": 30, "hint": "Small label above the heading, e.g. 'What we do'." },
+          "heading": { "type": "text", "max": 60 },
+          "items": { "type": "list", "min": 3, "max": 3, "hint": "The three most important services or service groups.", "fields": {
+            "title": { "type": "text", "max": 34 },
+            "description": { "type": "text", "max": 150 }
+          } },
+          "cta": { "type": "button", "hint": "Link to /services." }
+        } },
+        { "id": "approach", "label": "Why choose us", "layout": "split", "slots": {
+          "heading": { "type": "text", "max": 60 },
+          "body": { "type": "longtext", "max": 380 },
+          "points": { "type": "list", "min": 3, "max": 3, "hint": "Three real reasons to choose this business, drawn from the brief.", "fields": {
+            "title": { "type": "text", "max": 30 },
+            "description": { "type": "text", "max": 120 }
+          } },
+          "image": { "type": "image", "hint": "Photograph of the work or the people doing it." }
+        } },
+        { "id": "process", "label": "How it works", "layout": "steps", "slots": {
+          "heading": { "type": "text", "max": 60 },
+          "steps": { "type": "list", "min": 3, "max": 4, "hint": "What happens after the customer gets in touch, in order.", "fields": {
+            "title": { "type": "text", "max": 28 },
+            "description": { "type": "text", "max": 130 }
+          } }
+        } },
+        { "id": "cta", "label": "Closing call to action", "layout": "cta", "slots": {
+          "heading": { "type": "text", "max": 60 },
+          "body": { "type": "text", "max": 160 },
+          "button": { "type": "button" }
+        } }
+      ]
+    },
+    {
+      "id": "about", "title": "About", "path": "/about",
+      "sections": [
+        { "id": "hero", "label": "Page header", "layout": "pagehero", "slots": {
+          "eyebrow": { "type": "text", "max": 30 },
+          "heading": { "type": "text", "max": 65 },
+          "subheading": { "type": "text", "max": 170 }
+        } },
+        { "id": "story", "label": "Our story", "layout": "split", "slots": {
+          "heading": { "type": "text", "max": 60 },
+          "body": { "type": "longtext", "max": 750, "hint": "Two or three paragraphs separated by a blank line. Only facts from the brief." },
+          "image": { "type": "image", "hint": "Portrait of the owner or team, or the workspace." }
+        } },
+        { "id": "values", "label": "Values", "layout": "cards", "slots": {
+          "eyebrow": { "type": "text", "max": 30 },
+          "heading": { "type": "text", "max": 60 },
+          "items": { "type": "list", "min": 3, "max": 3, "hint": "How the business works, as practical commitments rather than abstract nouns.", "fields": {
+            "title": { "type": "text", "max": 30 },
+            "description": { "type": "text", "max": 150 }
+          } }
+        } },
+        { "id": "cta", "label": "Closing call to action", "layout": "cta", "slots": {
+          "heading": { "type": "text", "max": 60 },
+          "body": { "type": "text", "max": 160 },
+          "button": { "type": "button" }
+        } }
+      ]
+    },
+    {
+      "id": "services", "title": "Services", "path": "/services",
+      "sections": [
+        { "id": "hero", "label": "Page header", "layout": "pagehero", "slots": {
+          "eyebrow": { "type": "text", "max": 30 },
+          "heading": { "type": "text", "max": 65 },
+          "subheading": { "type": "text", "max": 170 }
+        } },
+        { "id": "list", "label": "Service list", "layout": "services", "slots": {
+          "items": { "type": "list", "min": 3, "max": 6, "hint": "One entry per service in the brief (group them if there are more than six).", "fields": {
+            "title": { "type": "text", "max": 40 },
+            "description": { "type": "text", "max": 260 },
+            "includes": { "type": "bullets", "min": 3, "max": 3, "maxEach": 50, "hint": "Three short things this service covers." }
+          } }
+        } },
+        { "id": "faq", "label": "FAQ", "layout": "faq", "slots": {
+          "heading": { "type": "text", "max": 60 },
+          "items": { "type": "list", "min": 5, "max": 6, "hint": "Questions a real customer asks before buying. Answers must not invent prices, timings or guarantees.", "fields": {
+            "question": { "type": "text", "max": 90 },
+            "answer": { "type": "text", "max": 320 }
+          } }
+        } },
+        { "id": "cta", "label": "Closing call to action", "layout": "cta", "slots": {
+          "heading": { "type": "text", "max": 60 },
+          "body": { "type": "text", "max": 160 },
+          "button": { "type": "button" }
+        } }
+      ]
+    },
+    {
+      "id": "contact", "title": "Contact", "path": "/contact",
+      "sections": [
+        { "id": "hero", "label": "Page header", "layout": "pagehero", "slots": {
+          "eyebrow": { "type": "text", "max": 30 },
+          "heading": { "type": "text", "max": 65 },
+          "subheading": { "type": "text", "max": 200 }
+        } },
+        { "id": "form", "label": "Contact form", "layout": "contact", "slots": {
+          "heading": { "type": "text", "max": 50 },
+          "note": { "type": "text", "max": 140, "hint": "What happens after they send the form. No response-time promise unless the brief states one." },
+          "submit_label": { "type": "text", "max": 24 }
+        } }
+      ]
+    }
+  ]
+}

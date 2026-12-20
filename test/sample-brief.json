@@ -1,0 +1,21 @@
+{
+  "start": true,
+  "brief": {
+    "businessName": "Harlow & Reed Joinery",
+    "niche": "Bespoke fitted furniture and joinery",
+    "location": "Bristol, UK",
+    "goal": "Quote requests",
+    "services": "Fitted wardrobes\nAlcove cabinets and shelving\nHome offices and studies\nUnder-stairs storage",
+    "audience": "Homeowners in Bristol and Bath with period houses who want furniture built to fit awkward spaces",
+    "tone": "Refined and calm, craftsman-like, not salesy",
+    "brandColors": "No brand colours yet. They like deep greens and natural oak.",
+    "facts": "Founded in 2014 by Tom Harlow, a City & Guilds qualified joiner.\nWorkshop in Bedminster, Bristol.\nEverything is made in their own workshop, nothing is outsourced.\n5-year workmanship guarantee.\nFree home visit and design consultation.",
+    "referenceSites": "",
+    "notes": "Message from Tom: we are a small team, me and two other joiners. Most of our work is Victorian and Georgian houses where nothing is square. People come to us after flat-pack or the big sliding-door companies could not fit their space. We measure, draw it up, build it in the workshop, then fit and hand-paint on site. We want the site to feel premium but honest. We are not the cheapest.",
+    "phone": "0117 496 0123",
+    "email": "hello@harlowreed.example",
+    "address": "Unit 4, Bedminster Works, Bristol",
+    "hours": "Monday to Friday, 8am to 5pm",
+    "testimonials": ""
+  }
+}

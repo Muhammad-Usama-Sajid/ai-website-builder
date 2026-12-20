@@ -1,0 +1,38 @@
+# Work order 3, W0 (3 Dec 2026): a LOCAL git safety net for the TOOL (code, knowledge, tests, settings).
+# No remote, never pushed. data/ (about 11 GB: client pictures, browser profiles with sign-ins, backups, client
+# job files) stays OUT, except the W4 block lists and look kits of each client (small text files).
+node_modules/
+# the tool's own Python and ffmpeg, made on each PC by scripts/setup-local-tools.mjs (owner, 4 Dec 2026)
+.venv/
+tools/ffmpeg/
+tools/ffmpeg-download-*/
+
+data/*
+!data/clients/
+data/clients/*
+!data/clients/*/
+data/clients/*/*
+!data/clients/*/design/
+data/clients/*/design/*
+!data/clients/*/design/layout/
+!data/clients/*/design/look/
+
+# named by the work order (already inside data/*, kept here so they stay out even if the rules above change)
+data/chrome-profile/
+data/shopify-profile/
+data/wix-profile/
+data/secrets/
+
+# keys, tokens, passwords, cookies: never in git, wherever they are
+**/secrets/
+.env
+.env.*
+*.pem
+*.key
+*cookie*.json
+*token*.json
+*credential*
+
+# stray files (a file named "nul" from a Windows redirect; an empty folder "2")
+/nul
+/2/

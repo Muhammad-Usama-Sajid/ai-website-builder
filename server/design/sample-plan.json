@@ -1,0 +1,586 @@
+{
+  "styles": {
+    "palette": {
+      "lightest": "#F6F2EA",
+      "light": "#EBE5D8",
+      "accent": "#2F5A43",
+      "dark": "#1F3A2C",
+      "darkest": "#17261E"
+    },
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "body": "Work Sans"
+    },
+    "headingTransform": "none",
+    "buttonShape": "square"
+  },
+  "headerButton": {
+    "text": "Book a home visit",
+    "link": "/contact"
+  },
+  "pages": [
+    {
+      "title": "Home",
+      "slug": "/",
+      "sections": [
+        {
+          "purpose": "hero",
+          "theme": "light",
+          "blocks": [
+            {
+              "type": "code",
+              "component": "eyebrow",
+              "props": {
+                "text": "Fitted joinery, Bristol and Bath",
+                "align": "left",
+                "variant": "soft",
+                "dot": true
+              },
+              "col": [
+                2,
+                12
+              ],
+              "row": [
+                3,
+                5
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<h1>Fitted joinery for rooms where nothing is square</h1><p class=\"sqsrte-large\">Wardrobes, alcove cabinets and home offices for Victorian and Georgian homes, made in our Bedminster workshop.</p>",
+              "col": [
+                2,
+                13
+              ],
+              "row": [
+                5,
+                14
+              ]
+            },
+            {
+              "type": "button",
+              "text": "Book a free home visit",
+              "link": "/contact",
+              "col": [
+                2,
+                7
+              ],
+              "row": [
+                15,
+                17
+              ]
+            },
+            {
+              "type": "button",
+              "text": "See our services",
+              "link": "/services",
+              "col": [
+                7,
+                12
+              ],
+              "row": [
+                15,
+                17
+              ]
+            },
+            {
+              "type": "image",
+              "query": "painted fitted alcove cabinets victorian living room",
+              "alt": "Painted fitted cabinets built into an alcove in a Victorian living room",
+              "col": [
+                14,
+                26
+              ],
+              "row": [
+                2,
+                19
+              ]
+            }
+          ]
+        },
+        {
+          "purpose": "intro",
+          "theme": "white",
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<h2>Made for one room at a time, in our own workshop</h2><p>Victorian and Georgian houses rarely have a straight wall or a square corner. We measure your room, draw the piece to suit it, build it in Bedminster and fit it on site. Nothing is outsourced.</p>",
+              "col": [
+                6,
+                22
+              ],
+              "row": [
+                2,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "purpose": "services",
+          "theme": "light",
+          "blocks": [
+            {
+              "type": "code",
+              "component": "section-title",
+              "props": {
+                "eyebrow": "What we make",
+                "heading": "Fitted work for the awkward corners of your home",
+                "highlight": "awkward corners",
+                "subheading": "",
+                "align": "left"
+              },
+              "col": [
+                2,
+                18
+              ],
+              "row": [
+                2,
+                7
+              ]
+            },
+            {
+              "type": "code",
+              "component": "feature-cards",
+              "props": {
+                "columns": 3,
+                "items": [
+                  {
+                    "icon": "ruler",
+                    "title": "Fitted wardrobes",
+                    "text": "Built around uneven walls and awkward corners, so the wardrobe looks as if it was always there."
+                  },
+                  {
+                    "icon": "book",
+                    "title": "Alcove cabinets and shelving",
+                    "text": "Cabinets and shelving made to fit your alcoves, however far the walls are from square."
+                  },
+                  {
+                    "icon": "home",
+                    "title": "Home offices and studies",
+                    "text": "A desk, shelving and storage planned around one room, so work has a proper place in the house."
+                  }
+                ]
+              },
+              "col": [
+                2,
+                26
+              ],
+              "row": [
+                9,
+                17
+              ]
+            },
+            {
+              "type": "button",
+              "text": "See all services",
+              "link": "/services",
+              "col": [
+                2,
+                7
+              ],
+              "row": [
+                19,
+                21
+              ]
+            }
+          ]
+        },
+        {
+          "purpose": "proof",
+          "theme": "dark",
+          "blocks": [
+            {
+              "type": "code",
+              "component": "stats",
+              "props": {
+                "variant": "divided",
+                "items": [
+                  {
+                    "value": 2014,
+                    "prefix": "",
+                    "suffix": "",
+                    "label": "Founded by Tom Harlow",
+                    "decimals": 0,
+                    "plain": true
+                  },
+                  {
+                    "value": 5,
+                    "prefix": "",
+                    "suffix": "-year",
+                    "label": "Workmanship guarantee",
+                    "decimals": 0,
+                    "plain": false
+                  }
+                ]
+              },
+              "col": [
+                5,
+                23
+              ],
+              "row": [
+                2,
+                6
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<p style=\"text-align:center\">Everything is made in our own Bedminster workshop by Tom and two other joiners.</p>",
+              "col": [
+                7,
+                21
+              ],
+              "row": [
+                7,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "purpose": "call to action",
+          "theme": "white",
+          "blocks": [
+            {
+              "type": "code",
+              "component": "cta-banner",
+              "props": {
+                "eyebrow": "Free home visit",
+                "heading": "Show us the room that would not fit",
+                "text": "We visit, measure and talk it through with you at no charge.",
+                "button": {
+                  "text": "Book a visit",
+                  "link": "/contact"
+                }
+              },
+              "col": [
+                2,
+                26
+              ],
+              "row": [
+                2,
+                15
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Services",
+      "slug": "/services",
+      "sections": [
+        {
+          "purpose": "hero",
+          "theme": "white-bold",
+          "blocks": [
+            {
+              "type": "code",
+              "component": "eyebrow",
+              "props": {
+                "text": "Services",
+                "align": "center",
+                "variant": "outline",
+                "dot": false
+              },
+              "col": [
+                10,
+                18
+              ],
+              "row": [
+                2,
+                4
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<h1 style=\"text-align:center\">Built to fit the room you have</h1><p style=\"text-align:center\">Four kinds of fitted furniture, each measured, drawn and made for one space.</p>",
+              "col": [
+                5,
+                23
+              ],
+              "row": [
+                4,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "purpose": "service detail",
+          "theme": "light",
+          "blocks": [
+            {
+              "type": "image",
+              "query": "joiner fitting oak wardrobe period bedroom",
+              "alt": "A joiner fitting a painted wardrobe into a bedroom alcove",
+              "col": [
+                2,
+                13
+              ],
+              "row": [
+                2,
+                18
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<h2>Fitted wardrobes</h2><p>Built around uneven walls, sloping ceilings and chimney breasts. We scribe every edge to the wall, so there are no gaps to fill.</p><h3>Under-stairs storage</h3><p>Drawers and cupboards made for the odd shape under your stairs, so the space is used properly.</p>",
+              "col": [
+                15,
+                26
+              ],
+              "row": [
+                4,
+                13
+              ]
+            },
+            {
+              "type": "button",
+              "text": "Ask about your room",
+              "link": "/contact",
+              "col": [
+                15,
+                20
+              ],
+              "row": [
+                14,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "purpose": "how it works",
+          "theme": "white",
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<h2>How it works</h2>",
+              "col": [
+                2,
+                14
+              ],
+              "row": [
+                2,
+                4
+              ]
+            },
+            {
+              "type": "code",
+              "component": "steps",
+              "props": {
+                "items": [
+                  {
+                    "title": "Free home visit",
+                    "text": "We look at the space and talk through what you need."
+                  },
+                  {
+                    "title": "Measure and draw",
+                    "text": "We measure carefully, allowing for walls that lean, and draw the design."
+                  },
+                  {
+                    "title": "Build in the workshop",
+                    "text": "Your furniture is made by our own joiners in Bedminster."
+                  },
+                  {
+                    "title": "Fit and hand-paint",
+                    "text": "We fit it and paint it on site, so it meets the walls cleanly."
+                  }
+                ]
+              },
+              "col": [
+                2,
+                26
+              ],
+              "row": [
+                6,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "purpose": "call to action",
+          "theme": "dark",
+          "blocks": [
+            {
+              "type": "text",
+              "html": "<h2 style=\"text-align:center\">Not the cheapest, but built to fit</h2><p style=\"text-align:center\">Tell us about the room. The first visit and design talk are free.</p>",
+              "col": [
+                6,
+                22
+              ],
+              "row": [
+                2,
+                8
+              ]
+            },
+            {
+              "type": "button",
+              "text": "Book a free home visit",
+              "link": "/contact",
+              "col": [
+                11,
+                17
+              ],
+              "row": [
+                9,
+                11
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Contact",
+      "slug": "/contact",
+      "sections": [
+        {
+          "purpose": "hero",
+          "theme": "light",
+          "blocks": [
+            {
+              "type": "image",
+              "query": "joinery workshop bench hand tools oak",
+              "alt": "Hand tools on an oak workbench in the Bedminster workshop",
+              "col": [
+                2,
+                13
+              ],
+              "row": [
+                2,
+                14
+              ]
+            },
+            {
+              "type": "text",
+              "html": "<h1>Book a free home visit</h1><p class=\"sqsrte-large\">Tell us about the room and we will arrange a time to come and measure. There is no charge for the visit or the design consultation.</p>",
+              "col": [
+                14,
+                26
+              ],
+              "row": [
+                2,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "purpose": "details",
+          "theme": "white",
+          "blocks": [
+            {
+              "type": "code",
+              "component": "icon-row",
+              "props": {
+                "variant": "cards",
+                "align": "left",
+                "items": [
+                  {
+                    "icon": "phone",
+                    "label": "0117 496 0123",
+                    "text": "Call us in working hours"
+                  },
+                  {
+                    "icon": "mail",
+                    "label": "Email",
+                    "text": "hello@harlowreed.example"
+                  },
+                  {
+                    "icon": "pin",
+                    "label": "Workshop",
+                    "text": "Unit 4, Bedminster Works, Bristol"
+                  },
+                  {
+                    "icon": "clock",
+                    "label": "Hours",
+                    "text": "Monday to Friday, 8am to 5pm"
+                  }
+                ]
+              },
+              "col": [
+                2,
+                26
+              ],
+              "row": [
+                2,
+                7
+              ]
+            },
+            {
+              "type": "button",
+              "text": "Email us",
+              "link": "mailto:hello@harlowreed.example",
+              "col": [
+                2,
+                7
+              ],
+              "row": [
+                8,
+                10
+              ]
+            },
+            {
+              "type": "button",
+              "text": "Call the workshop",
+              "link": "tel:01174960123",
+              "col": [
+                7,
+                12
+              ],
+              "row": [
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "purpose": "reassurance",
+          "theme": "dark",
+          "blocks": [
+            {
+              "type": "code",
+              "component": "icon-row",
+              "props": {
+                "variant": "chips",
+                "align": "center",
+                "items": [
+                  {
+                    "icon": "hammer",
+                    "label": "Made in our own workshop",
+                    "text": ""
+                  },
+                  {
+                    "icon": "shield",
+                    "label": "5-year guarantee",
+                    "text": ""
+                  },
+                  {
+                    "icon": "award",
+                    "label": "City & Guilds qualified",
+                    "text": ""
+                  }
+                ]
+              },
+              "col": [
+                4,
+                24
+              ],
+              "row": [
+                2,
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Sample plan for tests: Harlow & Reed Joinery (fictional)."
+  ]
+}

@@ -1,0 +1,91 @@
+/* Table and Calendar views of a board. */
+.view { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 0 8px 72px; }
+.vw-panel { flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--surface); color: var(--text); border-radius: 12px; box-shadow: var(--shadow); overflow: hidden; }
+
+/* ---- Table */
+.vt-scroll { flex: 1; min-height: 0; overflow: auto; }
+.vt-scroll:focus { outline: none; }
+.vt { width: 100%; min-width: 760px; border-collapse: separate; border-spacing: 0; font-size: 14px; }
+.vt thead th { position: sticky; top: 0; z-index: 2; background: var(--surface); border-bottom: 1px solid var(--line); padding: 0; text-align: left; font-weight: 600; white-space: nowrap; }
+.vt-sort { width: 100%; justify-content: flex-start; gap: 4px; background: none; border-radius: 0; padding: 10px 12px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.vt-sort:hover { background: var(--hover); color: var(--text); }
+.vt-sort:focus-visible { outline-offset: -2px; }
+.vt-sort.active { color: var(--text); }
+.vt-arrow { display: inline-block; min-width: 10px; color: var(--primary); }
+.vt tbody th, .vt tbody td { padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; text-align: left; font-weight: 400; }
+.vt tbody tr { cursor: pointer; }
+.vt tbody tr:hover > * { background: var(--hover); }
+.vt tbody tr.vt-empty { cursor: default; }
+.vt tbody tr.vt-empty:hover > * { background: none; }
+.vt-empty td { padding: 32px 12px; text-align: center; color: var(--muted); }
+.vt-card { width: 34%; min-width: 220px; }
+.vt-open { display: flex; align-items: center; justify-content: flex-start; gap: 8px; width: 100%; padding: 2px 4px; margin: -2px -4px; background: none; font-weight: 500; text-align: left; white-space: normal; }
+.vt-open:hover { background: none; text-decoration: underline; }
+.vt-title { overflow-wrap: anywhere; }
+.vt-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; }
+.vt-dot-none { background: transparent; box-shadow: inset 0 0 0 1.5px var(--line); }
+.vt-dot-image { background: var(--subtle); }
+.vt-done { flex: none; display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: var(--ok-solid); color: #fff; }
+tr.complete .vt-title { color: var(--muted); }
+.vt-list { color: var(--muted); white-space: nowrap; }
+.vt .labels { flex-wrap: wrap; max-width: 240px; }
+
+/* ---- Calendar */
+.vc-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; border-bottom: 1px solid var(--line); flex: none; }
+.vc-month { font-size: 16px; font-weight: 600; min-width: 140px; }
+.vc-nav { display: flex; align-items: center; gap: 2px; }
+.vc-undated { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); }
+.vc-undated svg { color: var(--subtle); }
+.vc-grid {
+  flex: 1; min-height: 0; overflow-y: auto;
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-rows: auto repeat(var(--weeks), minmax(min-content, 1fr));
+}
+.vc-wd { position: sticky; top: 0; z-index: 1; background: var(--surface); padding: 6px 8px; font-size: 12px; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--line); }
+.vc-day { min-width: 0; min-height: 88px; display: flex; flex-direction: column; gap: 4px; padding: 4px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .12s; }
+.vc-day:nth-child(7n + 7) { border-right: 0; }
+.vc-day.outside { background: var(--surface-2); }
+.vc-day.outside .vc-date, .vc-day.outside .vc-card { opacity: .6; }
+.vc-day.drop-over { background: var(--hover); box-shadow: inset 0 0 0 2px var(--primary); }
+.vc-date { display: flex; justify-content: flex-end; padding: 0 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.vc-wd-inline { display: none; }
+.vc-dn { min-width: 22px; height: 22px; padding: 0 6px; display: inline-grid; place-items: center; border-radius: 11px; }
+.vc-day.today .vc-dn { background: var(--primary); color: var(--primary-text); }
+.vc-cards { display: grid; gap: 4px; min-width: 0; }
+.vc-card {
+  position: relative; display: flex; align-items: center; justify-content: flex-start; gap: 4px; width: 100%; min-width: 0;
+  padding: 4px 6px; background: var(--card); color: var(--text); border-radius: 6px; box-shadow: var(--shadow);
+  font-size: 12px; font-weight: 500; line-height: 16px; text-align: left; overflow: hidden;
+}
+.vc-card:hover { background: var(--card); box-shadow: var(--shadow), inset 0 0 0 2px var(--primary); }
+.vc-card.has-bar { padding-left: 10px; }
+.vc-card.is-dragged { opacity: .4; }
+.vc-bar { position: absolute; left: 0; top: 0; bottom: 0; width: 4px; }
+.vc-card { align-items: flex-start; white-space: normal; }
+.vc-title { flex: 1; min-width: 0; overflow: hidden; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.vc-card.complete .vc-title { color: var(--muted); text-decoration: line-through; }
+.vc-card.complete .vc-time { text-decoration: none; }
+.vc-done { display: inline-grid; place-items: center; width: 13px; height: 13px; margin-right: 4px; vertical-align: -2px; border-radius: 50%; background: var(--ok-solid); color: #fff; }
+.vc-time { margin-right: 4px; color: var(--subtle); font-weight: 400; font-variant-numeric: tabular-nums; }
+.vc-time.late { color: var(--alert); font-weight: 600; }
+.vc-more { justify-content: flex-start; padding: 2px 6px; background: none; font-size: 12px; font-weight: 600; color: var(--muted); }
+.vc-more:hover { background: var(--hover); color: var(--text); }
+.vc-more-list { display: grid; gap: 6px; }
+.vc-more-list .vc-card { font-size: 13px; padding-top: 6px; padding-bottom: 6px; }
+
+.vc-empty-month { display: none; }
+
+/* Narrow: the month becomes a list of the days that have cards (plus today). */
+@media (max-width: 600px) {
+  .vc-empty-month { display: block; padding: 16px 12px; text-align: center; color: var(--muted); font-size: 13px; }
+  .view { padding: 0 4px 68px; }
+  .vc-month { min-width: 0; }
+  .vc-grid { display: flex; flex-direction: column; }
+  .vc-wd { display: none; }
+  .vc-day { flex: none; min-height: 0; border-right: 0; flex-direction: row; align-items: flex-start; gap: 8px; padding: 8px; }
+  .vc-day.outside, .vc-day:not(.has-cards):not(.today) { display: none; }
+  .vc-date { flex: none; width: 56px; justify-content: flex-start; gap: 4px; align-items: center; }
+  .vc-wd-inline { display: inline; }
+  .vc-cards { flex: 1; }
+  .vc-card { font-size: 13px; padding-top: 6px; padding-bottom: 6px; }
+}

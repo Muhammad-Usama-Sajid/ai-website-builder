@@ -1,0 +1,28 @@
+{
+  "about": "NEUTRAL TEST DATA (owner 8 Dec 2026, item 14): a sample site's native styles in the shape of foundation.json (fonts + buttons) and site.json colours. No client. The script font is set on Heading 4 by an override (as a site does with a style font).",
+  "foundation": {
+    "fonts": {
+      "headings": { "font": "Cormorant Garamond", "weight": "500", "transform": "None", "letterSpacing": "0em", "lineHeight": "1.08em",
+        "px": { "Heading 1": 66, "Heading 2": 54, "Heading 3": 30, "Heading 4": 44 },
+        "lineHeights": { "h1": 1.08, "h2": 1.08, "h3": 1.08, "h4": 1.1 } },
+      "paragraphs": { "font": "Karla", "lineHeight": "1.7em", "letterSpacing": "0em",
+        "px": { "Paragraph 1": 21, "Paragraph 2": 17, "Paragraph 3": 15 },
+        "lineHeights": { "p1": 1.7, "p2": 1.7, "p3": 1.5 } },
+      "monospace": { "font": "Karla", "weight": "700", "lineHeight": "1.2em", "letterSpacing": "0.24em", "px": { "Miscellaneous": 13 } },
+      "buttons": { "font": "Karla", "weight": "700", "transform": "None", "letterSpacing": "0.06em", "size": "15px" }
+    },
+    "buttons": {
+      "Primary": { "shape": "Pill", "fill": "Fill", "outline": "0px" },
+      "Secondary": { "shape": "Pill", "fill": "Outline", "outline": "1px" },
+      "Tertiary": { "shape": "Underline", "fill": "No fill", "outline": "0px" }
+    }
+  },
+  "overrides": { "h4": { "font": "Great Vibes", "weight": 400, "why": "the script font on Heading 4" } },
+  "colours": {
+    "palette": { "paper": "#FFFDF9", "cream": "#FAF5EE", "berry": "#9C3D5E", "ink": "#2B2622", "blush": "#F2DADF", "white": "#FFFFFF" },
+    "themes": {
+      "white": { "background": "paper", "heading": "ink", "body": "ink", "button": "berry", "buttonText": "white" },
+      "light": { "background": "cream", "heading": "ink", "body": "ink", "button": "berry", "buttonText": "white" }
+    }
+  }
+}

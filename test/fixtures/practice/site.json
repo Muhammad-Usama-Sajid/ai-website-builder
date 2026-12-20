@@ -1,0 +1,520 @@
+{
+  "about": "The PRACTICE site (TEST SITE Quillmoor, a made-up business). Block list format: knowledge/LAYOUT-LIST.md.",
+  "client": "mz03a56740cf",
+  "site": "https://maple-river-k3d1.squarespace.com",
+  "copyFrom": "zz-empty-shell",
+  "shell": {
+    "page": "zz-full-test",
+    "samples": [
+      "zz-full-test",
+      "zz-proof2",
+      "zz-phase8-hard",
+      "zz-map-test",
+      "zz-quillmoor-home"
+    ]
+  },
+  "styles": "foundation.json",
+  "images": {
+    "about-workshop-crop": {
+      "file": "img/crops/about-workshop-crop.jpg",
+      "focal": [
+        0.3,
+        0.18
+      ]
+    },
+    "work-wardrobe": {
+      "file": "img/work-wardrobe.jpg",
+      "focal": [
+        0.5,
+        0.5
+      ]
+    },
+    "work-stair-crop": {
+      "file": "img/crops/work-stair-crop.jpg",
+      "focal": [
+        0.5,
+        0.45
+      ]
+    },
+    "work-kitchen": {
+      "file": "img/work-kitchen.jpg",
+      "focal": [
+        0.5,
+        0.55
+      ]
+    },
+    "work-kitchen-tall": {
+      "file": "img/crops/work-kitchen-tall.jpg",
+      "focal": [
+        0.5,
+        0.55
+      ]
+    },
+    "work-door": {
+      "file": "img/work-door.jpg",
+      "focal": [
+        0.5,
+        0.35
+      ]
+    },
+    "hero": {
+      "file": "img/hero.jpg",
+      "focal": [
+        0.72,
+        0.4
+      ]
+    },
+    "detail-chisel": {
+      "file": "img/detail-chisel.jpg",
+      "focal": [
+        0.4,
+        0.45
+      ]
+    },
+    "detail-marking": {
+      "file": "img/detail-marking.jpg",
+      "focal": [
+        0.5,
+        0.45
+      ]
+    }
+  },
+  "look": {
+    "css": [
+      "look/native-components.css",
+      "look/labels.css",
+      "look/pill.css"
+    ],
+    "code": {
+      "gradient-heading": "look/code/gradient-heading.html"
+    }
+  },
+  "forms": {
+    "enquiry": {
+      "id": "6b0f81da54bab20a5a9f2ad4",
+      "about": "zz-quillmoor-home Form: a form WITH storage (Name, Phone, E-mail, a choice, a message)"
+    }
+  },
+  "units": {
+    "service-card": {
+      "about": "a tight open card: photo, title, text, link close together (owner W5D 4 Dec 2026; zz-test-home); title, text and link in adjacent rows (owner W5H 4 Dec 2026: allowed inside a card)",
+      "blocks": [
+        {
+          "key": "photo",
+          "type": "image",
+          "img": "work-wardrobe",
+          "radius": 4,
+          "z": 16,
+          "d": [
+            0,
+            7,
+            0,
+            6
+          ],
+          "m": [
+            0,
+            8,
+            0,
+            6
+          ]
+        },
+        {
+          "key": "title",
+          "type": "text",
+          "style": "h3",
+          "words": "Title",
+          "z": 30,
+          "d": [
+            0,
+            7,
+            7,
+            8
+          ],
+          "m": [
+            0,
+            8,
+            7,
+            8
+          ]
+        },
+        {
+          "key": "text",
+          "type": "text",
+          "style": "p3",
+          "words": "Text",
+          "color": "#5E5A52",
+          "z": 30,
+          "d": [
+            0,
+            7,
+            8,
+            10
+          ],
+          "m": [
+            0,
+            8,
+            8,
+            10
+          ]
+        },
+        {
+          "key": "link",
+          "type": "text",
+          "style": "p3",
+          "words": "<a href=\"#top\">Link →</a>",
+          "z": 30,
+          "d": [
+            0,
+            7,
+            10,
+            11
+          ],
+          "m": [
+            0,
+            8,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    "image-card": {
+      "about": "an image card: photo + one short title (W5 test page zz-test-inner, 6 copies); the title in the middle of its rows (owner look review 4 Dec 2026: more room under the photo)",
+      "blocks": [
+        {
+          "key": "photo",
+          "type": "image",
+          "img": "work-door",
+          "alt": "Photo",
+          "radius": 4,
+          "z": 16,
+          "d": [
+            0,
+            8,
+            0,
+            6
+          ],
+          "m": [
+            0,
+            8,
+            0,
+            6
+          ]
+        },
+        {
+          "key": "title",
+          "type": "text",
+          "style": "h4",
+          "words": "Title",
+          "dva": "center",
+          "va": "center",
+          "z": 30,
+          "d": [
+            0,
+            8,
+            6,
+            8
+          ],
+          "m": [
+            0,
+            8,
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    "info-item": {
+      "about": "a contact detail: a short title and its text in adjacent rows (W5 test page zz-test-contact, 3 copies)",
+      "blocks": [
+        {
+          "key": "title",
+          "type": "text",
+          "style": "h4",
+          "words": "Title",
+          "z": 30,
+          "d": [
+            0,
+            10,
+            0,
+            1
+          ],
+          "m": [
+            0,
+            8,
+            0,
+            1
+          ]
+        },
+        {
+          "key": "text",
+          "type": "text",
+          "style": "p3",
+          "words": "Text",
+          "color": "#5E5A52",
+          "z": 30,
+          "d": [
+            0,
+            10,
+            1,
+            3
+          ],
+          "m": [
+            0,
+            8,
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    "work-card": {
+      "about": "an open card: photo, title, text, link (one style per block)",
+      "blocks": [
+        {
+          "key": "photo",
+          "type": "image",
+          "img": "work-wardrobe",
+          "radius": 4,
+          "z": 16,
+          "d": [
+            0,
+            7,
+            0,
+            6
+          ],
+          "m": [
+            0,
+            8,
+            0,
+            6
+          ]
+        },
+        {
+          "key": "title",
+          "type": "text",
+          "style": "h3",
+          "words": "Title",
+          "z": 30,
+          "d": [
+            0,
+            7,
+            7,
+            9
+          ],
+          "m": [
+            0,
+            8,
+            7,
+            8
+          ]
+        },
+        {
+          "key": "text",
+          "type": "text",
+          "style": "p3",
+          "words": "Text",
+          "color": "#5E5A52",
+          "z": 30,
+          "d": [
+            0,
+            7,
+            9,
+            11
+          ],
+          "m": [
+            0,
+            8,
+            8,
+            11
+          ]
+        },
+        {
+          "key": "link",
+          "type": "text",
+          "style": "p3",
+          "words": "<a href=\"#top\">Link →</a>",
+          "z": 30,
+          "d": [
+            0,
+            7,
+            11,
+            12
+          ],
+          "m": [
+            0,
+            8,
+            11,
+            12
+          ]
+        }
+      ]
+    }
+  },
+  "footer": {
+    "about": "Practice site (Quillmoor Joinery): the footer plan the tool's full test designs with every practice page (owner, 5 Dec 2026: every site has a footer plan). Words = the practice site's current footer.",
+    "sections": [
+      {
+        "rows": {
+          "d": 10,
+          "m": 15
+        },
+        "blocks": [
+          {
+            "key": "brand",
+            "type": "text",
+            "style": "h4",
+            "words": "Quillmoor Joinery",
+            "d": [
+              2,
+              12,
+              2,
+              4
+            ],
+            "m": [
+              2,
+              10,
+              2,
+              4
+            ]
+          },
+          {
+            "key": "about",
+            "type": "text",
+            "style": "p2",
+            "words": "Fitted furniture, staircases, kitchens and doors, made to measure in one small&nbsp;workshop.",
+            "d": [
+              2,
+              12,
+              4,
+              6
+            ],
+            "m": [
+              2,
+              10,
+              4,
+              7
+            ]
+          },
+          {
+            "key": "contactLabel",
+            "type": "text",
+            "style": "mono",
+            "words": "Contact",
+            "d": [
+              18,
+              26,
+              2,
+              3
+            ],
+            "m": [
+              2,
+              10,
+              8,
+              9
+            ]
+          },
+          {
+            "key": "phone",
+            "type": "text",
+            "style": "p2",
+            "words": "<a href=\"tel:01632960418\">01632 960418</a>",
+            "d": [
+              18,
+              26,
+              3,
+              4
+            ],
+            "m": [
+              2,
+              10,
+              9,
+              11
+            ]
+          },
+          {
+            "key": "rule",
+            "type": "line",
+            "d": [
+              2,
+              26,
+              7,
+              8
+            ],
+            "m": [
+              2,
+              10,
+              12,
+              13
+            ]
+          },
+          {
+            "key": "copy",
+            "type": "text",
+            "style": "p3",
+            "words": "© 2026 Quillmoor Joinery",
+            "d": [
+              2,
+              14,
+              8,
+              9
+            ],
+            "m": [
+              2,
+              10,
+              13,
+              14
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "colours": {
+    "about": "Practice site (Quillmoor Joinery): the colours its section themes draw now (measured 5 Dec 2026), as the plan the tool's full test designs with.",
+    "palette": {
+      "forest": "#1F3B30",
+      "cream": "#F4EFE6",
+      "sand": "#E2D5C0",
+      "charcoal": "#22211F",
+      "brass": "#B07A45"
+    },
+    "themes": {
+      "dark": {
+        "background": "forest",
+        "heading": "cream",
+        "body": "cream",
+        "label": "sand",
+        "line": "brass",
+        "button": "brass",
+        "buttonText": "charcoal",
+        "overlay": "charcoal"
+      },
+      "light": {
+        "background": "sand",
+        "heading": "charcoal",
+        "body": "charcoal",
+        "label": "charcoal",
+        "line": "brass",
+        "button": "brass",
+        "buttonText": "charcoal",
+        "overlay": "charcoal"
+      },
+      "white": {
+        "background": "cream",
+        "heading": "charcoal",
+        "body": "charcoal",
+        "label": "forest",
+        "line": "brass",
+        "button": "brass",
+        "buttonText": "charcoal",
+        "overlay": "charcoal"
+      }
+    },
+    "photoOverlay": "charcoal",
+    "pill": {
+      "fill": "cream",
+      "text": "forest"
+    }
+  }
+}

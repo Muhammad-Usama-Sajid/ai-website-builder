@@ -1,0 +1,20 @@
+{
+  "name": "sqsp-builder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local tool: client brief -> brand strategy + site copy (Claude; Gemini optional) -> preview -> Squarespace build sheet",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node scripts/unit-tests.mjs",
+    "sqsp:login": "node squarespace/login.js",
+    "sqsp:probe": "node squarespace/probe.js",
+    "sqsp:fill": "node squarespace/build.js",
+    "map:verify": "node scripts/sqsp-map.mjs verify"
+  },
+  "dependencies": {
+    "@shopify/dev-mcp": "1.19.0",
+    "less": "^4.2.0",
+    "playwright-core": "^1.65.1"
+  }
+}

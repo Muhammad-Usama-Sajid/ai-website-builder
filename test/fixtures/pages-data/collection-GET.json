@@ -1,0 +1,41 @@
+{
+ "id": "6b04766dd93296538285b6aa",
+ "websiteId": "6b04762823343c0c4ed1c1a5",
+ "backgroundSource": 1,
+ "enabled": true,
+ "starred": false,
+ "type": 10,
+ "ordering": 3,
+ "title": "New About",
+ "navigationTitle": "New About",
+ "urlId": "new-about",
+ "itemCount": 0,
+ "deleted": false,
+ "updatedOn": 1795454573905,
+ "description": {
+  "html": "",
+  "raw": false
+ },
+ "folder": false,
+ "dropdown": false,
+ "homepage": false,
+ "typeName": "page",
+ "regionName": "default",
+ "synchronizing": false,
+ "iTunesEnabled": false,
+ "revalidateBefore": 1795454573905,
+ "categoryPagesSeoHidden": false,
+ "tagPagesSeoHidden": false,
+ "headerFooterVisibilitySettings": {
+  "hideHeader": false,
+  "hideFooter": false,
+  "hideChildHeader": false,
+  "hideChildFooter": false
+ },
+ "qrCodeEnabled": false,
+ "pagePermissionType": 1,
+ "typeLabel": "page",
+ "fullUrl": "/new-about",
+ "passwordProtected": false,
+ "draft": false
+}

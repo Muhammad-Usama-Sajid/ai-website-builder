@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Hand redraw of the sample design (test data)</title>
+<!-- NEUTRAL TEST DATA (owner 8 Dec 2026, item 14): the same page redrawn BY HAND with the 7 kinds of faults the owner
+     found: 1 labels lose capitals, 2 text sizes / weights moved to one style each, 3 buttons narrow and in one colour,
+     4 joined parts split (number above the script word, the inline script word on its own line, the two-part card as
+     two cards), 5 plain bullets without lines, 6 square photos, 7 taller sections / content lower. -->
+<style>
+:root{--paper:#FFFDF9;--cream:#FAF5EE;--berry:#9C3D5E;--ink:#2B2622;--sage:#9DB49A;--sage-lt:#E7EEE3;--sage-dk:#41594A;--blush:#F2DADF;--blush-2:#F8EAEC;--line:#E6DAD2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:17px/1.7 Karla,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+section{padding:130px 80px;position:relative}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08}
+h1{font-size:66px}h2{font-size:56px}h3{font-size:30px}
+.eyebrow{font:700 15.4px/1.2 Karla,Arial,sans-serif;letter-spacing:.24em;color:var(--berry)}
+.script{font-family:"Great Vibes",cursive;font-size:46px;line-height:1.1;color:var(--berry)}
+.lead{font-size:17px;max-width:520px;margin-top:20px}
+.btn{display:inline-block;font:700 15px/1 Karla,Arial,sans-serif;letter-spacing:.06em;padding:20px 18px;border-radius:999px;text-decoration:none;background:var(--berry);color:#fff}
+.hero{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero .btns{display:flex;gap:16px;margin-top:34px}
+.hero img{width:100%;height:520px;object-fit:cover;display:block}
+.chap .top{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:end}
+.chap .num{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:66px;line-height:1.08;color:var(--blush)}
+.chap .when{display:block;margin-top:24px;font-family:"Great Vibes",cursive;font-size:46px;color:var(--berry);line-height:1}
+.chap .txt{font-size:17px}
+.chap .body{display:grid;grid-template-columns:5fr 6fr;gap:70px;margin-top:70px}
+.chap .body img{width:100%;height:460px;object-fit:cover;display:block}
+.chap .box{background:#fff;border:1px solid var(--line);border-radius:6px;padding:48px 50px;box-shadow:0 20px 40px rgba(110,42,67,.08)}
+.chap ul,.role ul{margin-top:20px;padding-left:22px}
+.chap li,.role li{padding:10px 0}
+.chap .foot{margin-top:28px}
+.role{background:var(--cream)}
+.role .head{max-width:760px;margin:0 auto}
+.role .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:60px}
+.role .col{padding:52px 54px;border-radius:6px}
+.role .yes{background:var(--paper)}.role .no{background:var(--blush-2)}
+@media (max-width:767px){
+  section{padding:80px 22px}
+  h1{font-size:47.65px}h2{font-size:39.4px}h3{font-size:24.2px}
+  .script{font-size:35px}
+  .hero,.chap .top,.chap .body,.role .grid{grid-template-columns:1fr;gap:28px}
+  .hero img{height:380px}
+  .chap .num{font-size:47.65px}
+  .chap .body img{height:320px}
+  .chap .box{padding:32px 24px}
+  .role .col{padding:32px 24px}
+}
+</style></head>
+<body>
+<header>Header</header>
+<section class="hero">
+  <div>
+    <p class="eyebrow">Welcome to the sample studio</p>
+    <p class="script">Calm days ahead</p>
+    <h1>Kind support for growing families</h1>
+    <p class="lead">Steady, practical help before, during and after the big day, from one person you know.</p>
+    <div class="btns"><a class="btn" href="#">Book a free call</a><a class="btn" href="#">Call the studio</a></div>
+  </div>
+  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='700'%3E%3Crect width='600' height='700' fill='%23C9B8A8'/%3E%3C/svg%3E" alt="A calm room">
+</section>
+<section class="chap">
+  <div class="top">
+    <div>
+      <span class="num">01</span>
+      <p class="when">Before the start</p>
+      <h2>Planning support</h2>
+    </div>
+    <p class="txt">Prepare with personal guidance, clear information and a plan made for your own needs.</p>
+  </div>
+  <div class="body">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='600'%3E%3Crect width='500' height='600' fill='%23A8B8A0'/%3E%3C/svg%3E" alt="A quiet corner">
+    <div class="box">
+      <h3>What planning can include</h3>
+      <ul>
+        <li>A written plan and the steps to it</li>
+        <li>Simple lessons, at your own pace</li>
+        <li>Ways to stay calm and comfortable</li>
+        <li>Help for your partner and family</li>
+      </ul>
+      <div class="foot"><a class="btn" href="#">Ask about planning</a></div>
+    </div>
+  </div>
+</section>
+<section class="role">
+  <div class="head">
+    <p class="eyebrow">Good to know</p>
+    <h2 style="margin-top:14px">What we</h2>
+    <p class="script">do</p>
+  </div>
+  <div class="grid">
+    <div class="col yes">
+      <h3>We do</h3>
+      <ul><li>Give steady support and calm words</li><li>Share clear facts, so you choose</li><li>Help with comfort and breathing</li></ul>
+    </div>
+    <div class="col no">
+      <h3>We do not</h3>
+      <ul><li>Do medical tasks</li><li>Make choices for you</li><li>Replace your doctor</li></ul>
+    </div>
+  </div>
+</section>
+<footer>Footer</footer>
+</body></html>

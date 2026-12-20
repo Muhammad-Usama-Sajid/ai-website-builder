@@ -1,0 +1,5 @@
+# The tool's own Python packages (owner, 4 Dec 2026: only what the tool needs, in the tool folder's .venv).
+# Made by: node scripts/setup-local-tools.mjs  (from the PC's normal Python 3.13).
+# Used by: squarespace/faces.py, side-by-side.py, scroll-video.py, scripts/mockup-compare-stitch.py.
+numpy==2.5.4
+opencv-python-headless==5.0.0.93

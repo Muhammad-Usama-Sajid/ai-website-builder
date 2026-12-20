@@ -1,0 +1,12 @@
+{
+ "about": "Fixture for test/one-system.test.js: foundation-status.json of a site whose pages are not built yet (grid from scripts/measure-site-grid.mjs --write) and the texts exact-place.js would measure.",
+ "foundationStatus": {
+  "grid": { "left": 72, "width": 1296, "row": 39.17, "rowGap": 11, "colGap": 11, "vw": 1440, "page": 1440, "columns": 26, "headerPad": 96, "measuredOn": "https://birch-meadow-t2x9.squarespace.com/about", "readOnly": true }
+ },
+ "cache": { "headerPad": 104, "buttons": { "white": { "primary": "rgb(20, 20, 20)", "secondary": "rgba(0, 0, 0, 0)" } }, "grid": { "left": 72, "width": 1296, "row": 39.17, "rowGap": 11 }, "vw": 1440, "at": "2026-11-28T18:00:00.000Z" },
+ "texts": [
+  { "width": 610, "it": { "single": false, "bx": { "x": 72, "y": 180, "w": 604.4, "h": 151.2 } } },
+  { "width": 230, "it": { "single": true, "bx": { "x": 72, "y": 120, "w": 300, "h": 22 } } },
+  { "width": 400, "it": { "single": false, "bx": { "x": 700, "y": 400, "w": 380.25, "h": 96.04 } } }
+ ]
+}
