@@ -62,9 +62,11 @@ So the tool automates the editor from a signed-in browser session, the same way 
 
 ## 🎨 Wix
 
-- **Through the Wix MCP:** site creation, media, forms, SEO tags and page passwords. These are tested.
-- **Layout:** the Wix MCP cannot do layout, so the tool uses the Wix Studio editor's internal *Document Services API* in the browser. With it, it adds native sections, text, images, galleries and tabs.
-- **Status:** the layout work is still being tested.
+- **Through the Wix MCP:** site creation, media folders and uploads, forms and SEO tags.
+- **Layout:** the Wix MCP cannot do layout, so the tool works in the Wix Studio editor from a signed-in browser session, using the editor's own *Document Services API*. It adds native sections, text, images, Pro Galleries, tabs and forms, and sets the separate desktop, tablet and phone layouts.
+- **Quick changes:** photo swaps (also inside a Pro Gallery), text changes and link swaps, without touching the rest of the page.
+- **Delivery:** page passwords for client review, publishing only after my written OK, making pages public, form e-mails to the client's address, and transferring the site to the client's own Wix account.
+- **Used on a real client site:** a full Wix Studio site was built, published and handed over to the client this way (16–18 Dec 2026).
 
 ## 📋 Our board, inspired by Trello
 
