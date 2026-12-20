@@ -99,9 +99,9 @@ The board installs on a phone as an app (PWA). It works on iPhone through Safari
 
 ## 💰 AI cost (real numbers)
 
-**About $15 per complete website.**
+**Real cost: about $15 of AI credit per complete website.**
 
-The AI runs through Claude Code in headless mode (`claude -p`) on a flat-rate subscription. The figures below are the API-equivalent cost that Claude Code reports for each session. They show how much work was done; they are not money actually billed.
+The AI runs through Claude Code in headless mode (`claude -p`) on a flat-rate subscription. The table below uses a different measure: the **API-equivalent price** that Claude Code reports for each session, meaning what the same work would cost at pay-per-use API rates. It shows how much work was done; it is not the money actually spent.
 
 | Measure | Value |
 |---|---|
@@ -124,6 +124,8 @@ The AI runs through Claude Code in headless mode (`claude -p`) on a flat-rate su
 ## Development timeline
 
 The dates come from the tool's own records and its private Git history (422 commits, 3–20 Dec 2026). That history is not published, because it contains client data. From now on, new work is committed here.
+
+**How it was built:** by me with AI coding assistants (Claude Code). I designed, directed, tested and reviewed every part.
 
 | Date (2026) | Milestone |
 |---|---|
