@@ -6,15 +6,15 @@
 
 ---
 
-## ⭐ The hardest part: building Squarespace sites with no API, no MCP and no CLI
+## ⭐ The hardest part: building Squarespace pages
 
-**Shopify** has a CLI, an Admin API and an official MCP server. **Wix** has an MCP server. **Squarespace has none of these.** It has no public API, MCP server, CLI or SDK for building pages. Its editor is a closed web app.
+**Shopify** has a CLI, an Admin API and an official MCP server. **Wix** has an MCP server. **Squarespace has no public API, MCP server, CLI or SDK for building pages.** (It does offer official tools for other areas, such as commerce and domains, but not for page layout.) Its page editor is a closed web app.
 
-So I reverse-engineered it.
+So the tool automates the editor from a signed-in browser session, the same way a person works in it.
 
 ### How it works
-1. **Studied the editor itself.** I read **223 of the Squarespace editor's own JavaScript bundles** and **6 complete page documents (302 blocks)** to learn the private data format and the internal endpoints the editor uses (`knowledge/page-data-study/FINDINGS.md`).
-2. **Called the editor's own endpoints from a signed-in Chrome tab.** Playwright drives a real Chrome over the DevTools Protocol. The tool sends each request from inside the page, with the session's CSRF "crumb" token, exactly as the editor would:
+1. **Studied how the editor saves a page.** I studied **6 complete page documents (302 blocks)** and the editor's own scripts in the browser, read-only, to learn the page data format and the requests the editor sends when you save (`knowledge/page-data-study/FINDINGS.md`).
+2. **Works inside a signed-in Chrome tab.** Playwright drives a real Chrome over the DevTools Protocol. The tool sends each request from inside the page, with the session's CSRF "crumb" token, exactly as the editor would:
 
    | Endpoint (internal) | Used for |
    |---|---|
@@ -121,6 +121,22 @@ The AI runs through Claude Code in headless mode (`claude -p`) on a flat-rate su
 - **Cheaper model for light work:** Sonnet handles it, and Opus is kept for design and build.
 - **Free without AI:** checks, previews, Trello sync, metrics and all the builder scripts run as plain code at no AI cost.
 
+## Development timeline
+
+The dates come from the tool's own records and its private Git history (422 commits, 3–20 Dec 2026). That history is not published, because it contains client data. From now on, new work is committed here.
+
+| Date (2026) | Milestone |
+|---|---|
+| 26 Nov | Read-only study of how the Squarespace editor stores and saves a page (6 page documents, 302 blocks) |
+| 29 Nov | First AI work sessions logged by the board's worker |
+| 30 Nov – 1 Dec | Phone app (PWA) and secure remote access through a Cloudflare Tunnel |
+| 3 Dec | The tool moves into Git (local, private repository) |
+| 5–9 Dec | First client sites built from block lists; "proof of origin" for the design-to-grid converter |
+| 10–11 Dec | Visual check suite (check version 6) and live read-back of published pages |
+| 13–14 Dec | Board comments and replies always reach the card; Shopify work for client stores |
+| 15–19 Dec | Check versions 11–14: a stricter finish gate before delivery |
+| 20 Dec | This public snapshot, with client data removed |
+
 ## Size
 
 | Language | Files | Lines |
@@ -137,7 +153,7 @@ The AI runs through Claude Code in headless mode (`claude -p`) on a flat-rate su
 - **Browser automation:** `playwright-core` driving real Chrome over CDP, with one shared signed-in browser
 - **Board and phone app:** a Chrome Manifest V3 extension and a Progressive Web App, with a service worker
 - **Vision checks:** Python, OpenCV, numpy and ffmpeg
-- **Platforms:** Squarespace (reverse-engineered internal API), Shopify CLI + Admin API + Dev MCP, Wix MCP + Studio Document Services
+- **Platforms:** Squarespace (editor automation in a signed-in browser session), Shopify CLI + Admin API + Dev MCP, Wix MCP + Studio Document Services
 - **AI:** Claude Code in headless mode
 - **Remote access:** Cloudflare Tunnel
 - **Deploy previews:** Cloudflare Pages (wrangler)
