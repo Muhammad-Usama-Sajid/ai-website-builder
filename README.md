@@ -99,6 +99,8 @@ The board installs on a phone as an app (PWA). It works on iPhone through Safari
 
 ## 💰 AI cost (real numbers)
 
+**About $15 per complete website.**
+
 The AI runs through Claude Code in headless mode (`claude -p`) on a flat-rate subscription. The figures below are the API-equivalent cost that Claude Code reports for each session. They show how much work was done; they are not money actually billed.
 
 | Measure | Value |
@@ -108,7 +110,7 @@ The AI runs through Claude Code in headless mode (`claude -p`) on a flat-rate su
 | Opus sessions (design and build) | 340, **$4.70** each on average |
 | Sonnet sessions (lighter work) | 226, **$0.31** each on average |
 | Cost per finished page | **$5.23 – $23.62** |
-| One complete client site | about **$181** over 89 sessions |
+| One complete client site (API-equivalent) | **$69–90** for the newest 5–7 page sites, down from $165 for the first |
 | One phone chat message | about **$0.50** (the Status button is free) |
 
 **How I brought costs down:**
